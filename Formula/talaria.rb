@@ -5,23 +5,23 @@ class Talaria < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/infiquetra/talaria/releases/download/v0.9.7/talaria-0.9.7-aarch64-apple-darwin.tar.gz"
-      sha256 "cca0f31a57b5c607e34cdb339a6ed4d6cb5ac5efc15f9bf27a0796ac77696c15"
+      url "https://github.com/infiquetra/talaria/releases/download/v0.9.8/talaria-0.9.8-aarch64-apple-darwin.tar.gz"
+      sha256 "5e50f08b2460b55fcc8a845db29afd170247d3e22ccf93792546c8a225a4d0db"
     end
     on_intel do
-      url "https://github.com/infiquetra/talaria/releases/download/v0.9.7/talaria-0.9.7-x86_64-apple-darwin.tar.gz"
-      sha256 "506a59577c57c1881eabe827f5b40d348378bda189c24a61e2754468c098241f"
+      url "https://github.com/infiquetra/talaria/releases/download/v0.9.8/talaria-0.9.8-x86_64-apple-darwin.tar.gz"
+      sha256 "27dacfa67370ef7890b5115e3b27b37ec0968c5fc2742bd72c8530fe8d266166"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/infiquetra/talaria/releases/download/v0.9.7/talaria-0.9.7-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "287001ff930bf3b94c217a2906e7fe094115283cc2dc3f4124229480f2e612c5"
+      url "https://github.com/infiquetra/talaria/releases/download/v0.9.8/talaria-0.9.8-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "f4d39d7d12662ffff8533784c5e25d6de4af5687280a934ae0b65e5784cad8c0"
     end
     on_intel do
-      url "https://github.com/infiquetra/talaria/releases/download/v0.9.7/talaria-0.9.7-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "9797e8f34c7201536f7abad47e326d0e54df0f3e72dc905eb559258a73313cd5"
+      url "https://github.com/infiquetra/talaria/releases/download/v0.9.8/talaria-0.9.8-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "262331f81c017d66def5353241870c7e416ec41196b81fc0a54d848e5bd37f74"
     end
   end
 
